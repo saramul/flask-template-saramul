@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+  {{ title }}
+{% endblock %}
+{% block content %}
+  <h1>{{ title }}</h1>
+  <hr>
+  <h2>My Favorite Sports</h2>
+  <!-- <h3>1. {{ sports[0] }}</h3>
+  <h3>2. {{ sports[1] }}</h3>
+  <h3>3. {{ sports[2] }}</h3>
+  <h3>4. {{ sports[3] }}</h3>
+  <h3>5. {{ sports[4] }}</h3> -->
+  {% for sport in sports %}
+      <h3>{{ loop.index }}. {{ sport }}</h3>
+  {% endfor %}
+{% endblock %}
