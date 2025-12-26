@@ -27,7 +27,7 @@ def fav_sports():
 
 @app.route('/favorite/foods')
 def fav_foods():
-  foods = ['Tomyam Koong', 'Papaya Salad', 'PadThai']
+  foods = ['Tomyam Koong', 'Papaya Salad', 'PadThai', 'หมูผัดกระเทียมราดข้าว', 'ก๋วยเตี๋ยวต้มยำ']
   title = 'Favorite Foods Page'
   return render_template('favorite_foods.html',
                          title=title,
